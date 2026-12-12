@@ -173,7 +173,7 @@ object RunAnnotationsCLI extends App with LazyLogging {
     sys.error(s"${outDir.getCanonicalPath} is not a directory")
   }
 
-  // insure existence of the specified restart file
+  // ensure existence of the specified restart file
   if (useRestart)
     restartFile.createNewFile()
 
